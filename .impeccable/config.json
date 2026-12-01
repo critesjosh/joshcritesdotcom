@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T21:41:05.273Z",
+        "reason": "critique 2026-12-01 detector sub-agent: static scan measures hero text (.concept-field, field.css) against paper #f4f0e5; real background is forest-night #182015 plus scrim"
+      }
+    ]
+  }
+}

@@ -53,7 +53,7 @@
     <script>
       document.documentElement.classList.add("js");
     </script>
-    <link rel="stylesheet" href="/assets/field.css?v=6" />
+    <link rel="stylesheet" href="/assets/field.css?v=7" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -84,7 +84,10 @@
         --paper: #f4f0e5;
         --line: #d8cfb8;
         --accent: #a44e22;
-        --accent-wash: #ebdfc9;
+        --accent-wash: #f0e6d4;
+        --accent-edge: #d8b68e;
+        --ink-soft: #4e5045;
+        --paper-shade: #eee9dc;
         --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       }
       * {
@@ -132,30 +135,10 @@
         width: min(1100px, calc(100% - 2.5rem));
         margin: 0 auto;
       }
-      .site-header {
-        display: grid;
-        grid-template-columns: 180px minmax(0, 720px);
-        gap: 2.5rem;
-        align-items: end;
-        padding: clamp(3.5rem, 10vw, 7rem) 0 3rem;
-        border-bottom: 1px solid var(--line);
-      }
-      .site-header > div {
-        grid-column: 2;
-      }
-      h1,
       h2,
       h3,
       p {
         margin-top: 0;
-      }
-      h1 {
-        max-width: 15ch;
-        margin-bottom: 0.35rem;
-        font-size: clamp(3rem, 7vw, 5.6rem);
-        line-height: 0.95;
-        font-weight: 500;
-        letter-spacing: 0;
       }
       h2 {
         font-size: clamp(1.8rem, 4vw, 2.7rem);
@@ -169,27 +152,6 @@
         line-height: 1.2;
         font-weight: 600;
       }
-      .motto {
-        margin-bottom: 1.25rem;
-        color: var(--accent);
-        font-size: 1.25rem;
-        font-style: italic;
-      }
-      .intro {
-        max-width: 58ch;
-        font-size: 1.2rem;
-        line-height: 1.55;
-      }
-      .toc {
-        display: grid;
-        grid-template-columns: 180px minmax(0, 1fr);
-        gap: 2.5rem;
-        padding: 2.3rem 0;
-        border-bottom: 1px solid var(--line);
-      }
-      .eyebrow,
-      .toc h2,
-      .section-number,
       .meta,
       .status,
       .section-close {
@@ -197,30 +159,6 @@
         font-size: 0.73rem;
         letter-spacing: 0.05em;
         text-transform: uppercase;
-      }
-      .toc h2 {
-        margin: 0;
-        color: var(--muted);
-        font-weight: 500;
-      }
-      .toc ol {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.6rem 2rem;
-        margin: 0;
-        padding: 0;
-        list-style: none;
-      }
-      .toc a {
-        display: flex;
-        gap: 0.7rem;
-        color: var(--ink);
-        text-decoration: none;
-      }
-      .toc a span {
-        color: var(--accent);
-        font-family: var(--mono);
-        font-size: 0.8rem;
       }
       main {
         display: grid;
@@ -234,12 +172,6 @@
         border-bottom: 1px solid var(--line);
         scroll-margin-top: 1rem;
       }
-      .section-number {
-        grid-column: 1;
-        align-self: start;
-        padding-top: 0.65rem;
-        color: var(--accent);
-      }
       section::before {
         content: attr(data-number);
         position: absolute;
@@ -250,17 +182,16 @@
         font-size: 0.73rem;
         letter-spacing: 0.05em;
       }
-      .section-heading {
-        display: flex;
-        align-items: baseline;
-        gap: 0.8rem;
+      main p {
+        max-width: 38.5rem;
       }
-      .section-heading .section-number {
-        display: none;
+      p,
+      li {
+        text-wrap: pretty;
       }
       .section-intro {
         max-width: 65ch;
-        color: #4e5045;
+        color: var(--ink-soft);
       }
       .questions {
         margin: 2rem 0 0;
@@ -314,7 +245,7 @@
         padding: 0.12rem 0.38rem;
         color: var(--accent);
         background: var(--accent-wash);
-        border: 1px solid #d8b68e;
+        border: 1px solid var(--accent-edge);
       }
       .entry p {
         margin-bottom: 0.65rem;
@@ -334,7 +265,7 @@
         margin-top: 1rem;
         padding: 0.8rem 1rem;
         border-left: 2px solid var(--accent);
-        background: #eee9dc;
+        background: var(--paper-shade);
       }
       .entry summary {
         cursor: pointer;
@@ -350,7 +281,7 @@
       }
       .section-toggle > summary {
         cursor: pointer;
-        list-style-position: outside;
+        list-style-position: inside;
       }
       .section-toggle > summary::marker {
         color: var(--accent);
@@ -389,7 +320,7 @@
       }
       .book-note {
         display: block;
-        color: #4e5045;
+        color: var(--ink-soft);
       }
       .now-grid {
         display: grid;
@@ -430,7 +361,7 @@
         margin: 2rem 0 0;
         padding: 1rem 1.4rem;
         border-left: 3px solid var(--accent);
-        color: #43453a;
+        color: var(--ink-soft);
         font-size: 1.1rem;
         font-style: italic;
       }
@@ -458,11 +389,21 @@
       .section-close:hover {
         text-decoration-thickness: 2px;
       }
+      .to-contents {
+        margin: 2.5rem 0 0;
+        font-family: var(--mono);
+        font-size: 0.73rem;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+      .to-contents a {
+        color: var(--muted);
+      }
       footer {
         position: relative;
         display: flex;
         align-items: flex-end;
-        min-height: clamp(28rem, 72svh, 52rem);
+        min-height: clamp(18rem, 40svh, 26rem);
         padding: 4rem 0;
         overflow: hidden;
         color: #fff2d2;
@@ -498,20 +439,27 @@
       .footer-inner {
         position: relative;
         z-index: 2;
+        display: grid;
+        grid-template-columns: 180px minmax(0, 720px);
+        gap: 0 2.5rem;
         width: min(1100px, calc(100% - 2.5rem));
         margin: 0 auto;
       }
-      @media (min-width: 900px) {
-        h1 {
-          font-size: clamp(3.5rem, 6vw, 4.8rem);
-        }
-        .toc {
-          position: relative;
-        }
-        .toc h2 {
-          position: sticky;
-          top: 1.5rem;
-        }
+      .footer-inner p {
+        grid-column: 2;
+        margin: 0;
+      }
+      .footer-inner .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem 1.5rem;
+        margin-top: 0.75rem;
+      }
+      .footer-links a {
+        color: #ffc267;
+      }
+      .footer-links a:focus-visible {
+        outline-color: #ffc267;
       }
       @media (max-width: 700px) {
         body {
@@ -520,24 +468,8 @@
         .page {
           width: min(100% - 2rem, 720px);
         }
-        .site-header {
-          grid-template-columns: 1fr;
-          gap: 1.5rem;
-          padding-top: 3.5rem;
-        }
-        .site-header > div {
-          grid-column: 1;
-          grid-row: 2;
-        }
-        .toc,
         main {
           display: block;
-        }
-        .toc h2 {
-          margin-bottom: 1rem;
-        }
-        .toc ol {
-          grid-template-columns: 1fr;
         }
         section {
           padding: 3.25rem 0;
@@ -553,6 +485,15 @@
         .career-item {
           grid-template-columns: 1fr;
           gap: 0.5rem;
+        }
+        .footer-image img {
+          object-position: 18% 55%;
+        }
+        .footer-inner {
+          grid-template-columns: 1fr;
+        }
+        .footer-inner p {
+          grid-column: 1;
         }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -570,20 +511,8 @@
       data-presence-url="/assets/presence.json"
       aria-label="Introduction and site navigation"
     >
-      <div class="concept-field-scene concept-field-scene-sunset" aria-hidden="true">
-        <div class="concept-field-image concept-field-image-base"></div>
-        <div class="concept-field-image concept-field-image-mid"></div>
-        <div class="concept-field-image concept-field-image-foreground"></div>
-      </div>
-      <div class="concept-field-scene concept-field-scene-forest" aria-hidden="true">
-        <div class="concept-field-image concept-field-image-base"></div>
-        <div class="concept-field-image concept-field-image-mid"></div>
-        <div class="concept-field-image concept-field-image-foreground"></div>
-      </div>
-      <div class="concept-field-scene concept-field-scene-leaf" aria-hidden="true">
-        <div class="concept-field-image concept-field-image-base"></div>
-        <div class="concept-field-image concept-field-image-mid"></div>
-        <div class="concept-field-image concept-field-image-foreground"></div>
+      <div class="concept-field-scene" aria-hidden="true">
+        <div class="concept-field-image"></div>
       </div>
       <canvas class="concept-field-canvas" aria-hidden="true"></canvas>
       <div class="concept-field-interface">
@@ -612,7 +541,11 @@
           </div>
         </header>
 
-        <nav class="concept-field-navigation" aria-label="Explore this site">
+        <nav
+          class="concept-field-navigation"
+          id="explore"
+          aria-label="Explore this site"
+        >
           <p>Explore</p>
           <ol>
             <li>
@@ -658,9 +591,6 @@
             become projects or notes; others are useful because they remain
             open.
           </p>
-          <details class="section-toggle section-details">
-            <summary>View questions</summary>
-            <div class="section-content">
           <ol class="questions">
             <li>
               How does software development change when agents become
@@ -678,9 +608,6 @@
               What does it mean to steward complexity rather than control it?
             </li>
           </ol>
-          <button class="section-close" type="button">Close section</button>
-            </div>
-          </details>
         </section>
 
         <section id="work" data-number="02">
@@ -959,6 +886,9 @@
           <button class="section-close" type="button">Close section</button>
             </div>
           </details>
+          <p class="to-contents">
+            <a href="#explore">Contents <span aria-hidden="true">&#8593;</span></a>
+          </p>
         </section>
 
         <section id="ideas" data-number="03">
@@ -968,9 +898,6 @@
             may remain seeds; the longer ones follow an idea through the work
             that shaped it.
           </p>
-          <details class="section-toggle section-details">
-            <summary>View ideas and notes</summary>
-            <div class="section-content">
           <article class="entry">
             <h3>
               <a href="/posts/the-unit-is-not-the-agent/"
@@ -978,7 +905,7 @@
               >
             </h3>
             <p class="meta">
-              <span class="status">essay</span><span>September 2026</span
+              <span>Essay</span><span>September 2026</span
               ><span>AI, organizational design, human-machine systems</span>
             </p>
             <p>
@@ -994,7 +921,7 @@
               >
             </h3>
             <p class="meta">
-              <span class="status">essay</span><span>August 2026</span
+              <span>Essay</span><span>August 2026</span
               ><span>AI, judgement, organizational systems</span>
             </p>
             <p>
@@ -1003,22 +930,9 @@
               bottleneck.
             </p>
           </article>
-          <article class="entry">
-            <h3>
-              <a href="/posts/ai-native-developer-support-at-aztec/"
-                >Building AI-Native Developer Support at Aztec</a
-              >
-            </h3>
-            <p class="meta">
-              <span class="status">essay</span><span>July 2026</span
-              ><span>Agents, developer tools, knowledge systems</span>
-            </p>
-            <p>
-              What I learned building versioned knowledge, agent-readable
-              documentation, and execution environments for developer education
-              and support.
-            </p>
-          </article>
+          <details class="section-toggle section-details">
+            <summary>More essays and notes</summary>
+            <div class="section-content">
           <article class="entry">
             <h3>
               <a href="/posts/developer-relations-as-a-learning-system/"
@@ -1026,7 +940,7 @@
               >
             </h3>
             <p class="meta">
-              <span class="status">essay</span><span>July 2026</span
+              <span>Essay</span><span>July 2026</span
               ><span>DevRel, evaluation, feedback loops</span>
             </p>
             <p>
@@ -1084,6 +998,9 @@
           <button class="section-close" type="button">Close section</button>
             </div>
           </details>
+          <p class="to-contents">
+            <a href="#explore">Contents <span aria-hidden="true">&#8593;</span></a>
+          </p>
         </section>
 
         <section id="library" data-number="04">
@@ -1222,11 +1139,14 @@
           <button class="section-close" type="button">Close section</button>
             </div>
           </details>
+          <p class="to-contents">
+            <a href="#explore">Contents <span aria-hidden="true">&#8593;</span></a>
+          </p>
         </section>
 
         <section id="now" data-number="05">
           <h2>Now</h2>
-          <p class="meta">Last updated: September 2026</p>
+          <p class="meta">Last updated: December 2026</p>
           <p class="availability">
             I am exploring remote roles in AI engineering, developer experience,
             developer relations leadership, and forward-deployed engineering.
@@ -1264,7 +1184,7 @@
             <div>
               <h3>Local</h3>
               <p>
-                Continuing a Detroit-area workshop series on agentic
+                Developing a Detroit-area workshop series on agentic
                 fundamentals and practical systems.
               </p>
             </div>
@@ -1272,6 +1192,9 @@
           <button class="section-close" type="button">Close section</button>
             </div>
           </details>
+          <p class="to-contents">
+            <a href="#explore">Contents <span aria-hidden="true">&#8593;</span></a>
+          </p>
         </section>
 
         <section id="about" data-number="06">
@@ -1334,24 +1257,27 @@
           <button class="section-close" type="button">Close section</button>
             </div>
           </details>
+          <p class="to-contents">
+            <a href="#explore">Contents <span aria-hidden="true">&#8593;</span></a>
+          </p>
         </section>
 
         <section id="contact" data-number="07">
           <h2>Contact</h2>
           <p class="section-intro">
-            <a href="mailto:jc@joshcrites.com">jc@joshcrites.com</a><br /><a
+            <a href="mailto:jc@joshcrites.com">jc@joshcrites.com</a>
+          </p>
+          <p class="links">
+            <a
               href="https://github.com/critesjosh"
               >GitHub <span aria-hidden="true">&#8599;</span
               ><span class="sr-only"> (external site)</span></a
             >
-            &middot;
             <a href="https://www.linkedin.com/in/joshcrites"
               >LinkedIn <span aria-hidden="true">&#8599;</span
               ><span class="sr-only"> (external site)</span></a
             >
-            &middot;
             <a href="/assets/josh-crites-resume.pdf">Résumé</a>
-            &middot;
             <a href="https://twitter.com/critesjosh_"
               >X <span aria-hidden="true">&#8599;</span
               ><span class="sr-only"> (external site)</span></a
@@ -1378,6 +1304,9 @@
               ></cite
             >
           </blockquote>
+          <p class="to-contents">
+            <a href="#explore">Contents <span aria-hidden="true">&#8593;</span></a>
+          </p>
         </section>
       </main>
     </div>
@@ -1387,12 +1316,15 @@
         <img
           src="/assets/footer-sunset.webp"
           alt=""
-          loading="lazy"
           decoding="async"
         />
       </picture>
       <div class="footer-inner">
-        Josh Crites. A personal site and early digital assemblage.
+        <p>Josh Crites. A personal site and early digital assemblage.</p>
+        <p class="footer-links">
+          <a href="mailto:jc@joshcrites.com">jc@joshcrites.com</a>
+          <a href="#explore">Contents <span aria-hidden="true">&#8593;</span></a>
+        </p>
       </div>
     </footer>
     <style>
@@ -1441,6 +1373,6 @@
         if (link) openTargetSection(link.hash);
       });
     </script>
-    <script src="/assets/field.js?v=3" defer></script>
+    <script src="/assets/field.js?v=4" defer></script>
   </body>
 </html>
