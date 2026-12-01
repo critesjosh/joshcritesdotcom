@@ -3,12 +3,6 @@
   --field-muted: rgba(255, 242, 210, 0.72);
   --field-line: rgba(255, 242, 210, 0.24);
   --field-accent: #ffc267;
-  --image-shift-x: 0px;
-  --image-shift-y: 0px;
-  --mid-shift-x: 0px;
-  --mid-shift-y: 0px;
-  --foreground-shift-x: 0px;
-  --foreground-shift-y: 0px;
   position: relative;
   min-height: 100svh;
   overflow: hidden;
@@ -43,135 +37,22 @@
   position: absolute;
   z-index: 0;
   inset: 0;
-  opacity: 0;
-  animation: field-scene-cycle 24s linear infinite;
-  animation-play-state: paused;
 }
 
-.concept-field.scenes-ready .concept-field-scene {
-  animation-play-state: running;
-}
-
-.concept-field-scene-sunset {
-  opacity: 1;
-}
-
-.concept-field-scene-forest {
-  animation-delay: -16s;
-}
-
-.concept-field-scene-leaf {
-  animation-delay: -8s;
-}
-
+/* One authored moment: the landscape settles once on load, then holds still. */
 .concept-field-image {
   position: absolute;
-  inset: -2.5%;
+  inset: 0;
   pointer-events: none;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  will-change: transform;
-}
-
-.concept-field-image-base {
-  z-index: 0;
-  transform: translate3d(var(--image-shift-x), var(--image-shift-y), 0) scale(1.045);
-  animation: field-image-drift 28s ease-in-out infinite alternate;
-}
-
-.concept-field-image-mid {
-  z-index: 1;
-  transform: translate3d(var(--mid-shift-x), var(--mid-shift-y), 0) scale(1.045);
-  animation: field-mid-drift 23s ease-in-out infinite alternate;
-}
-
-.concept-field-image-foreground {
-  z-index: 2;
-  transform: translate3d(var(--foreground-shift-x), var(--foreground-shift-y), 0) scale(1.045);
-  animation: field-foreground-drift 18s ease-in-out infinite alternate;
-}
-
-.concept-field-scene-sunset .concept-field-image {
-  background-position: center 54%;
-}
-
-.concept-field-scene-sunset .concept-field-image-base {
   background-image: url("/assets/header-sunset.webp");
   background-image: image-set(
     url("/assets/header-sunset.avif") type("image/avif"),
     url("/assets/header-sunset.webp") type("image/webp")
   );
-}
-
-.concept-field.depth-ready .concept-field-scene-sunset .concept-field-image-mid,
-html:not(.js) .concept-field-scene-sunset .concept-field-image-mid {
-  background-image: url("/assets/header-mid.webp");
-  background-image: image-set(
-    url("/assets/header-mid.avif") type("image/avif"),
-    url("/assets/header-mid.webp") type("image/webp")
-  );
-}
-
-.concept-field.depth-ready .concept-field-scene-sunset .concept-field-image-foreground,
-html:not(.js) .concept-field-scene-sunset .concept-field-image-foreground {
-  background-image: url("/assets/header-foreground.webp");
-  background-image: image-set(
-    url("/assets/header-foreground.avif") type("image/avif"),
-    url("/assets/header-foreground.webp") type("image/webp")
-  );
-}
-
-.concept-field.forest-ready .concept-field-scene-forest .concept-field-image-base {
-  background-image: url("/assets/forest-path-base.webp");
-  background-image: image-set(
-    url("/assets/forest-path-base.avif") type("image/avif"),
-    url("/assets/forest-path-base.webp") type("image/webp")
-  );
-}
-
-.concept-field.forest-ready .concept-field-scene-forest .concept-field-image-mid {
-  background-image: url("/assets/forest-path-mid.webp");
-  background-image: image-set(
-    url("/assets/forest-path-mid.avif") type("image/avif"),
-    url("/assets/forest-path-mid.webp") type("image/webp")
-  );
-}
-
-.concept-field.forest-ready .concept-field-scene-forest .concept-field-image-foreground {
-  background-image: url("/assets/forest-path-foreground.webp");
-  background-image: image-set(
-    url("/assets/forest-path-foreground.avif") type("image/avif"),
-    url("/assets/forest-path-foreground.webp") type("image/webp")
-  );
-}
-
-.concept-field-scene-leaf .concept-field-image {
-  background-position: center 48%;
-}
-
-.concept-field.leaf-ready .concept-field-scene-leaf .concept-field-image-base {
-  background-image: url("/assets/orange-leaf-base.webp");
-  background-image: image-set(
-    url("/assets/orange-leaf-base.avif") type("image/avif"),
-    url("/assets/orange-leaf-base.webp") type("image/webp")
-  );
-}
-
-.concept-field.leaf-ready .concept-field-scene-leaf .concept-field-image-mid {
-  background-image: url("/assets/orange-leaf-mid.webp");
-  background-image: image-set(
-    url("/assets/orange-leaf-mid.avif") type("image/avif"),
-    url("/assets/orange-leaf-mid.webp") type("image/webp")
-  );
-}
-
-.concept-field.leaf-ready .concept-field-scene-leaf .concept-field-image-foreground {
-  background-image: url("/assets/orange-leaf-foreground.webp");
-  background-image: image-set(
-    url("/assets/orange-leaf-foreground.avif") type("image/avif"),
-    url("/assets/orange-leaf-foreground.webp") type("image/webp")
-  );
+  background-position: center 54%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  animation: field-image-settle 2.4s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .concept-field-canvas {
@@ -269,14 +150,13 @@ html:not(.js) .concept-field-scene-sunset .concept-field-image-foreground {
   width: min(100%, 29rem);
   padding: 1.15rem 1.25rem;
   border: 1px solid var(--field-line);
-  background: rgba(24, 32, 21, 0.56);
-  backdrop-filter: blur(9px);
+  background: #182015;
 }
 
 .concept-field-navigation > p {
   margin: 0 0 0.8rem;
   color: var(--field-muted);
-  font-size: 0.67rem;
+  font-size: 0.73rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -316,7 +196,7 @@ html:not(.js) .concept-field-scene-sunset .concept-field-image-foreground {
 .concept-field-navigation a span {
   color: var(--field-accent);
   font-family: ui-monospace, monospace;
-  font-size: 0.65rem;
+  font-size: 0.73rem;
 }
 
 .concept-field-navigation a:hover::after,
@@ -331,6 +211,11 @@ html:not(.js) .concept-field-scene-sunset .concept-field-image-foreground {
 }
 
 @media (max-width: 760px) {
+  /* Text spans the full width here, so the scrim cannot fade out to the right. */
+  .concept-field::after {
+    background: linear-gradient(180deg, rgba(24, 32, 21, 0.72), rgba(24, 32, 21, 0.6) 55%, rgba(24, 32, 21, 0.72));
+  }
+
   .concept-field-interface {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
@@ -359,60 +244,18 @@ html:not(.js) .concept-field-scene-sunset .concept-field-image-foreground {
   }
 }
 
-@keyframes field-scene-cycle {
-  0%, 27% {
-    opacity: 1;
-  }
-
-  33%, 94% {
-    opacity: 0;
-  }
-
-  100% {
-    opacity: 1;
-  }
-}
-
-@keyframes field-image-drift {
+@keyframes field-image-settle {
   from {
-    transform: translate3d(var(--image-shift-x), var(--image-shift-y), 0) scale(1.045);
+    transform: scale(1.04);
   }
   to {
-    transform: translate3d(calc(var(--image-shift-x) - 0.7%), calc(var(--image-shift-y) - 0.5%), 0) scale(1.085);
-  }
-}
-
-@keyframes field-mid-drift {
-  from {
-    transform: translate3d(var(--mid-shift-x), var(--mid-shift-y), 0) scale(1.045);
-  }
-  to {
-    transform: translate3d(calc(var(--mid-shift-x) + 0.35%), calc(var(--mid-shift-y) - 0.2%), 0) scale(1.075);
-  }
-}
-
-@keyframes field-foreground-drift {
-  from {
-    transform: translate3d(var(--foreground-shift-x), var(--foreground-shift-y), 0) scale(1.045);
-  }
-  to {
-    transform: translate3d(calc(var(--foreground-shift-x) + 0.65%), calc(var(--foreground-shift-y) - 0.3%), 0) scale(1.065);
+    transform: scale(1);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .concept-field-scene {
-    opacity: 0;
-    animation: none;
-  }
-
-  .concept-field-scene-sunset {
-    opacity: 1;
-  }
-
   .concept-field-image {
     animation: none;
-    transform: scale(1.045);
   }
 
   .concept-field-navigation a::after {

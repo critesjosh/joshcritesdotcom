@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T21:48:05.593674+00:00",
+  "title": "Design System: Josh Crites",
+  "extensions": {
+    "colorMeta": {
+      "rust": {
+        "role": "primary",
+        "displayName": "Rust",
+        "canonical": "#a44e22",
+        "tonalRamp": [
+          "#210000",
+          "#490c00",
+          "#742300",
+          "#9a4517",
+          "#bf673c",
+          "#e58a60",
+          "#ffb593",
+          "#ffe0c7"
+        ]
+      },
+      "rust-wash": {
+        "role": "primary",
+        "displayName": "Rust Wash",
+        "canonical": "#f0e6d4",
+        "tonalRamp": [
+          "#0f0a04",
+          "#2b2417",
+          "#4a412f",
+          "#6a604d",
+          "#8c816d",
+          "#afa48f",
+          "#d1c8b7",
+          "#f5eee1"
+        ]
+      },
+      "rust-edge": {
+        "role": "primary",
+        "displayName": "Rust Edge",
+        "canonical": "#d8b68e",
+        "tonalRamp": [
+          "#150800",
+          "#352004",
+          "#583c16",
+          "#795b35",
+          "#9c7c56",
+          "#bf9f78",
+          "#dfc4a5",
+          "#ffebd4"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#292a22",
+        "tonalRamp": [
+          "#0b0c08",
+          "#252620",
+          "#42433a",
+          "#616259",
+          "#82837a",
+          "#a5a69c",
+          "#c9cac2",
+          "#eeefe9"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#4e5045",
+        "tonalRamp": [
+          "#0b0c07",
+          "#25261e",
+          "#414339",
+          "#616357",
+          "#828478",
+          "#a4a79a",
+          "#c8cac0",
+          "#eeefe8"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#6c6b5c",
+        "tonalRamp": [
+          "#0c0b06",
+          "#26261c",
+          "#444335",
+          "#636253",
+          "#848374",
+          "#a7a696",
+          "#cbcabd",
+          "#f0efe5"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f4f0e5",
+        "tonalRamp": [
+          "#0d0b07",
+          "#27251f",
+          "#454239",
+          "#646158",
+          "#868278",
+          "#a9a59b",
+          "#ccc9c1",
+          "#f1eee8"
+        ]
+      },
+      "paper-shade": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "canonical": "#eee9dc",
+        "tonalRamp": [
+          "#0d0b07",
+          "#28251d",
+          "#464237",
+          "#656156",
+          "#878276",
+          "#a9a599",
+          "#cdc9bf",
+          "#f1eee7"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#d8cfb8",
+        "tonalRamp": [
+          "#0e0b04",
+          "#2a2517",
+          "#49412e",
+          "#69614c",
+          "#8a826c",
+          "#ada48f",
+          "#d0c9b7",
+          "#f3eee1"
+        ]
+      },
+      "forest-night": {
+        "role": "neutral",
+        "displayName": "Forest Night",
+        "canonical": "#182015",
+        "tonalRamp": [
+          "#080d07",
+          "#21271e",
+          "#3c4539",
+          "#5b6557",
+          "#7c8678",
+          "#9ea99a",
+          "#c4ccc0",
+          "#eaf1e8"
+        ]
+      },
+      "field-cream": {
+        "role": "neutral",
+        "displayName": "Field Cream",
+        "canonical": "#fff2d2",
+        "tonalRamp": [
+          "#0f0a01",
+          "#2c2411",
+          "#4b4126",
+          "#6b6044",
+          "#8d8164",
+          "#b0a486",
+          "#d2c8b0",
+          "#f5eedc"
+        ]
+      },
+      "field-amber": {
+        "role": "secondary",
+        "displayName": "Field Amber",
+        "canonical": "#ffc267",
+        "tonalRamp": [
+          "#1b0400",
+          "#3f1900",
+          "#673300",
+          "#8a5400",
+          "#ae7500",
+          "#d3993c",
+          "#efc07d",
+          "#ffe8b8"
+        ]
+      },
+      "moss": {
+        "role": "tertiary",
+        "displayName": "Moss",
+        "canonical": "#b8c28b",
+        "tonalRamp": [
+          "#0a0d00",
+          "#242802",
+          "#404712",
+          "#5f6733",
+          "#7f8854",
+          "#a2ab76",
+          "#c6cfa4",
+          "#ecf3d3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the opening scene only."
+      },
+      "tagline": {
+        "displayName": "Tagline",
+        "purpose": "Italic line under the name, in Field Amber."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2s; essay h1s at a larger clamp."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Entry, book, and career h3s."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; 17px under 700px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase mono for numbers, metadata, tags, link rows."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "nav-arrow",
+        "value": "150ms ease",
+        "purpose": "Field navigation arrow slide-in on hover/focus."
+      },
+      {
+        "name": "scene-settle",
+        "value": "2.4s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Provisional hero photograph settles once on load; none under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "essay-narrow",
+        "value": "520px"
+      },
+      {
+        "name": "narrow",
+        "value": "700px"
+      },
+      {
+        "name": "hero-stack",
+        "value": "760px"
+      },
+      {
+        "name": "wide",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "Rust underlined link; underline thickens on hover.",
+      "html": "<p class=\"ds-prose\">Read <a class=\"ds-link\" href=\"#\">the case study</a> or <a class=\"ds-link\" href=\"#\">GitHub <span aria-hidden=\"true\">&#8599;</span></a>.</p>",
+      "css": ".ds-prose{font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.65;color:#292a22;background:#f4f0e5;padding:1rem;margin:0}.ds-link{color:#a44e22;text-decoration-thickness:1px;text-underline-offset:.14em}.ds-link:hover{text-decoration-thickness:2px}.ds-link:focus-visible{outline:3px solid #a44e22;outline-offset:4px}"
+    },
+    {
+      "name": "Status Tag",
+      "kind": "chip",
+      "refersTo": "status-tag",
+      "description": "Honest state label inside an entry's metadata row.",
+      "html": "<span class=\"ds-status\">developing</span>",
+      "css": ".ds-status{display:inline-block;padding:.12rem .38rem;color:#a44e22;background:#f0e6d4;border:1px solid #d8b68e;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.73rem;letter-spacing:.05em;text-transform:uppercase}"
+    },
+    {
+      "name": "Entry",
+      "kind": "card",
+      "refersTo": "entry",
+      "description": "Rule-separated work entry: title, mono metadata, prose, link row. Not a card.",
+      "html": "<article class=\"ds-entry\"><h3>Marginalia</h3> <div class=\"ds-meta\"><span class=\"ds-status\">developing</span><span>Reading, privacy, AI</span></div><p>A personal reading project exploring what a book can become when notes, questions, and patterns stay connected.</p><p class=\"ds-links\"><a href=\"#\">Explore the repository</a><a href=\"#\">Source</a></p></article>",
+      "css": ".ds-entry{padding:1.4rem 1rem 1.6rem;border-top:1px solid #d8cfb8;border-bottom:1px solid #d8cfb8;background:#f4f0e5;color:#292a22;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.65}.ds-entry h3{display:inline;font-size:1.3rem;font-weight:600;line-height:1.2;margin:0}.ds-meta{display:flex;flex-wrap:wrap;gap:.55rem;margin:.45rem 0 .8rem;color:#6c6b5c;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.73rem;letter-spacing:.05em;text-transform:uppercase}.ds-status{padding:.12rem .38rem;color:#a44e22;background:#f0e6d4;border:1px solid #d8b68e}.ds-entry p{margin:0 0 .65rem}.ds-links{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.8rem}.ds-links a{color:#a44e22;text-underline-offset:.14em}.ds-links a:hover{text-decoration-thickness:2px}.ds-links a+a::before{content:' / ';color:#6c6b5c}.ds-links a:focus-visible{outline:3px solid #a44e22;outline-offset:4px}"
+    },
+    {
+      "name": "Section Disclosure",
+      "kind": "custom",
+      "refersTo": "disclosure-panel",
+      "description": "Native details with a rust mono summary; folds long sections without JS.",
+      "html": "<details class=\"ds-details\"><summary>View questions</summary><p>How does software development change when agents become increasingly capable builders?</p></details>",
+      "css": ".ds-details{background:#f4f0e5;padding:1rem;font-family:Georgia,'Times New Roman',serif;color:#292a22}.ds-details>summary{cursor:pointer;color:#a44e22;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85rem}.ds-details>summary::marker{color:#a44e22}.ds-details>summary:focus-visible{outline:3px solid #a44e22;outline-offset:4px}.ds-details p{margin:1rem 0 0}"
+    },
+    {
+      "name": "Inline Disclosure",
+      "kind": "custom",
+      "refersTo": "disclosure-panel",
+      "description": "Paper Shade panel with a rust left rule inside an entry.",
+      "html": "<details class=\"ds-inline\" open><summary>More context</summary><p>Additional detail stays folded until asked for.</p></details>",
+      "css": ".ds-inline{padding:.8rem 1rem;border-left:2px solid #a44e22;background:#eee9dc;font-family:Georgia,'Times New Roman',serif;color:#292a22}.ds-inline summary{cursor:pointer;color:#a44e22;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85rem}.ds-inline summary:focus-visible{outline:3px solid #a44e22;outline-offset:4px}.ds-inline p{margin:.85rem 0 0}"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "refersTo": "section-number",
+      "description": "Margin section number beside a serif headline.",
+      "html": "<div class=\"ds-section\"><span class=\"ds-num\">02</span><h2>Work and experiments</h2></div>",
+      "css": ".ds-section{display:grid;grid-template-columns:4rem 1fr;align-items:baseline;background:#f4f0e5;padding:1rem;color:#292a22}.ds-num{color:#a44e22;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.73rem;letter-spacing:.05em}.ds-section h2{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:2.4rem;font-weight:500;line-height:1.1}"
+    },
+    {
+      "name": "Blockquote",
+      "kind": "custom",
+      "refersTo": "blockquote",
+      "description": "Italic serif quote with a rust rule and mono citation.",
+      "html": "<blockquote class=\"ds-quote\"><p>We the Cypherpunks are dedicated to building anonymous systems.</p><cite>Eric Hughes</cite></blockquote>",
+      "css": ".ds-quote{margin:0;padding:1rem 1.4rem;border-left:3px solid #a44e22;background:#f4f0e5;color:#43453a;font-family:Georgia,'Times New Roman',serif;font-size:1.1rem;font-style:italic}.ds-quote p{margin:0 0 .4rem}.ds-quote cite{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.78rem;font-style:normal}"
+    },
+    {
+      "name": "Field Navigation",
+      "kind": "nav",
+      "refersTo": "field-navigation",
+      "description": "Provisional: the Explore list over the opening scene.",
+      "html": "<nav class=\"ds-fieldnav\" aria-label=\"Explore\"><p>Explore</p><ol><li><a href=\"#\"><span>01</span> Questions I'm exploring</a></li><li><a href=\"#\"><span>02</span> Work and experiments</a></li><li><a href=\"#\"><span>03</span> Ideas and notes</a></li></ol></nav>",
+      "css": ".ds-fieldnav{width:min(100%,29rem);padding:1.15rem 1.25rem;border:1px solid rgba(255,242,210,.24);background:#182015;color:#fff2d2}.ds-fieldnav>p{margin:0 0 .8rem;color:rgba(255,242,210,.72);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.73rem;letter-spacing:.1em;text-transform:uppercase}.ds-fieldnav ol{margin:0;padding:0;list-style:none}.ds-fieldnav li+li{border-top:1px solid rgba(255,242,210,.14)}.ds-fieldnav a{display:grid;grid-template-columns:2.25rem 1fr auto;gap:.65rem;align-items:center;min-height:2.75rem;color:#fff2d2;font-family:Georgia,'Times New Roman',serif;font-size:1.2rem;text-decoration:none}.ds-fieldnav a span{color:#ffc267;font-family:ui-monospace,monospace;font-size:.73rem}.ds-fieldnav a::after{content:'\\2198';color:#ffc267;font-family:ui-monospace,monospace;font-size:.72rem;opacity:0;transform:translate(-.25rem,-.25rem);transition:opacity 150ms ease,transform 150ms ease}.ds-fieldnav a:hover::after,.ds-fieldnav a:focus-visible::after{opacity:1;transform:none}.ds-fieldnav a:focus-visible{outline:3px solid #ffc267;outline-offset:4px}@media (prefers-reduced-motion:reduce){.ds-fieldnav a::after{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Notebook",
+    "overview": "**Creative North Star: \"The Field Notebook\"**\n\nThe site reads like a naturalist's notebook kept by an engineer: warm paper, a serif hand for the thinking, small monospace labels for the bookkeeping, and section numbers in the left margin. The outdoor world shows up at the edges, as a landscape at the top of the homepage and a sunset behind the footer, while the pages in between stay quiet and text-led.\n\nDensity is low and the reading column is narrow (720px of content beside a 180px margin). Hierarchy comes from type size, the serif/mono contrast, and hairline rules, not from boxes, cards, or color fields. A single rust accent carries every link, number, and marker. The world is flat: no shadows, no rounded corners, no surfaces lifted off the page.\n\nThe opening landscape scene (one sunset photograph, a still concept-graph canvas, a dark green scrim) is **provisional**. It is the current homepage expression, documented so it can be maintained, but it is not a binding part of the system and may be replaced.",
+    "keyCharacteristics": [
+      "Warm paper ground, near-black olive ink, one rust accent.",
+      "Georgia for all reading and headings; uppercase monospace for labels, metadata, numbers, and secondary actions.",
+      "Hairline 1px rules separate everything; nothing is boxed.",
+      "A fixed left margin column holds zero-padded section numbers (01–07).",
+      "Native `<details>` disclosures keep long sections folded without JavaScript.",
+      "Square corners everywhere."
+    ],
+    "rules": [
+      {
+        "name": "The One Voice Rule",
+        "body": "Rust is the only accent on paper; Field Amber is its counterpart on dark imagery. No second accent, no gradients on paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Converge Rule",
+        "body": "Homepage values are canonical. Essay pages (`assets/post.css`) currently use a lighter paper (`#f8f7f2`), redder accent (`#9d351e`), and cooler neutrals; they should converge on these tokens when next touched.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Hands Rule",
+        "body": "Serif speaks, mono annotates. Never set prose in mono or labels in serif.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Bold Headline Rule",
+        "body": "Large headings sit at 400–500; weight 600 is reserved for small titles that need to hold their own against body text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Margin Rule",
+        "body": "The left margin holds only numbers. Never put content, images, or navigation there.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "Nothing on the paper surface casts a shadow or floats. If something needs separation, use a rule.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** use Rust for every interactive and numbering element on paper, and Field Amber for the same roles over imagery.",
+      "**Do** separate content with 1px Line rules and whitespace, keeping corners square.",
+      "**Do** set labels, dates, tags, and numbers in uppercase mono; set everything readable in Georgia.",
+      "**Do** keep section numbers in the 180px margin column and content within 720px.",
+      "**Do** use native `<details>` for anything folded, so it works without JavaScript.",
+      "**Do** keep a reduced-motion and forced-colors path for any imagery or motion."
+    ],
+    "donts": [
+      "**Don't** add cards, box shadows, rounded corners, or filled panels on the paper surface.",
+      "**Don't** introduce a second accent color or decorative gradients on paper.",
+      "**Don't** use generic SaaS styling, glassmorphism or backdrop blur, stock or futuristic AI imagery, skill bars, testimonial carousels, corporate timelines, scroll-jacking, auto-rotating content, or motion that loops.",
+      "**Don't** spread the opening scene's imagery or canvas to other sections or pages; it is provisional and homepage-only.",
+      "**Don't** add new palette values in `assets/post.css`; converge essays on the homepage tokens instead."
+    ]
+  }
+}
